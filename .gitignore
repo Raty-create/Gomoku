@@ -1,0 +1,69 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+
+# Build output
+x64/
+x86/
+Win32/
+Debug/
+Release/
+ipch/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+*.exe
+*.dll
+*.lib
+*.exp
+*.out
+*.pch
+*.iobj
+*.ipdb
+
+# NuGet
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Trained models and datasets (large generated files)
+*.pth
+*.pt
+*.onnx
+*.npz
+*.npy
+
+# Kibo (Gomocup) raw game data
+오목 배틀/kibo_data/
+
+# Tools
+.freebuff/

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="오목 배틀/오목 배틀.vcxproj" Id="acc28958-6d8b-40b3-b3e9-6bc05f9235c2" />
+</Solution>
